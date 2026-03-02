@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Dog API V2",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
